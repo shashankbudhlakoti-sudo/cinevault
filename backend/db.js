@@ -6,6 +6,7 @@ const pool = new Pool({
   database: process.env.DB_NAME || "movie_bookings",
   password: process.env.DB_PASSWORD || "lightyagami12345@",
   port: process.env.DB_PORT || 5432,
+   ssl: { rejectUnauthorized: false}
 });
 
 // Test connection
